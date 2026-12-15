@@ -1,10 +1,117 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HandyFix Finds — 30-second home fixes</title>
-<style>body{font-family:system-ui,sans-serif;background:#111827;color:#f9fafb;margin:0;padding:24px}main{max-width:640px;margin:auto}h1{font-size:32px}.sub{color:#2dd4bf}.card{background:#1f2937;border-radius:16px;padding:18px;margin:14px 0}a.btn{display:block;background:#facc15;color:#111827;font-weight:700;text-align:center;padding:14px;border-radius:12px;text-decoration:none}small{color:#9ca3af}</style></head>
-<body><main><h1>HandyFix Finds</h1><p class="sub">30-second home fixes, daily.</p>
-<p><small>As an Amazon Associate I earn from qualifying purchases. Links below are paid links (#ad).</small></p>
-<!-- 联盟链接已填 tag=handyfixfinds-20；公开前需用户在 Amazon 复核三件商品在售 -->
-<div class="card"><h2>Drain hair catcher</h2><p>Stops hair before it clogs the drain.</p><a class="btn" href="https://www.amazon.com/dp/B07DWTPPJF/?tag=handyfixfinds-20" rel="nofollow sponsored noopener" target="_blank">See it on Amazon (paid link)</a></div>
-<div class="card"><h2>Fridge seal cleaning brush</h2><p>A narrow brush for the seal nobody cleans.</p><a class="btn" href="https://www.amazon.com/dp/B0F1CLYV5K/?tag=handyfixfinds-20" rel="nofollow sponsored noopener" target="_blank">See it on Amazon (paid link)</a></div>
-<div class="card"><h2>No-drill mop holder</h2><p>Wall storage for mops and brooms, no drilling.</p><a class="btn" href="https://www.amazon.com/dp/B01G1Y42H0/?tag=handyfixfinds-20" rel="nofollow sponsored noopener" target="_blank">See it on Amazon (paid link)</a></div>
-</main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HandyFix Finds — 30-Second Home Fixes That Actually Work</title>
+<meta name="description" content="Small tools that fix annoying home problems. Watch the 30-second demo, then grab the exact find.">
+<style>
+:root{--ink:#14213d;--muted:#5b6b82;--brand:#f5b301;--brand2:#0e9594;--bg:#f7f5ef;--card:#fff;--line:#e8e2d4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:inherit}
+header{position:sticky;top:0;z-index:10;background:rgba(247,245,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{max-width:1080px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:12px}
+.logo{width:40px;height:40px;border-radius:11px;background:var(--brand);display:grid;place-items:center;font-weight:900;font-size:18px}
+.brand{font-weight:900;font-size:20px;letter-spacing:-.02em}
+.nav .sp{flex:1}
+.yt{background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:999px;font-size:14px}
+.hero{max-width:1080px;margin:auto;padding:56px 20px 10px;text-align:center}
+.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.03em;margin:0 0 14px}
+.hero h1 em{font-style:normal;color:var(--brand2)}
+.hero p{color:var(--muted);font-size:18px;max-width:640px;margin:0 auto 8px;line-height:1.55}
+.disclosure{font-size:13px;color:var(--muted)}
+.filters{max-width:1080px;margin:26px auto 6px;padding:0 20px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.chip{border:1.5px solid var(--line);background:#fff;padding:9px 18px;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{max-width:1080px;margin:auto;padding:22px 20px 30px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 24px rgba(20,33,61,.06);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(20,33,61,.12)}
+.thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#ddd}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;top:12px;left:12px;background:var(--brand);font-weight:800;font-size:12px;padding:6px 11px;border-radius:999px;letter-spacing:.02em}
+.cat{position:absolute;top:12px;right:12px;background:rgba(20,33,61,.85);color:#fff;font-weight:700;font-size:12px;padding:6px 11px;border-radius:999px}
+.body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.body h2{margin:0;font-size:20px;letter-spacing:-.01em}
+.problem{color:#b3541e;font-weight:700;font-size:14px;margin:0}
+.desc{color:var(--muted);line-height:1.55;margin:0;font-size:15px;flex:1}
+.btn{display:block;text-align:center;background:var(--brand);color:var(--ink);font-weight:900;text-decoration:none;padding:15px;border-radius:13px;font-size:16px}
+.btn:hover{filter:brightness(1.05)}
+.watch{text-align:center;font-size:14px;color:var(--muted)}
+.watch a{font-weight:700;color:var(--brand2)}
+.how{max-width:1080px;margin:10px auto 0;padding:10px 20px 40px}
+.how h2{text-align:center;font-size:28px;letter-spacing:-.02em}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:20px}
+.step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.step b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--brand2);color:#fff;font-size:18px;margin-bottom:12px}
+.step p{color:var(--muted);line-height:1.55;margin:6px 0 0}
+footer{border-top:1px solid var(--line);padding:30px 20px 44px;text-align:center;color:var(--muted);font-size:14px;line-height:1.7}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<div class="logo">HF</div><div class="brand">HandyFix Finds</div><div class="sp"></div>
+<a class="yt" href="https://www.youtube.com/@HandyFixFinds" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+</div></header>
+
+<section class="hero">
+<h1>Annoying home problem?<br>There's a <em>30-second fix</em> for that.</h1>
+<p>We demo small, affordable tools that solve everyday kitchen, bathroom, and storage headaches — no fluff, just the fix.</p>
+<p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Product links below are paid links (#ad) — they cost you nothing extra.</p>
+</section>
+
+<div class="filters" id="filters"></div>
+<main class="grid" id="grid"></main>
+
+<section class="how">
+<h2>How it works</h2>
+<div class="steps">
+<div class="step"><b>1</b><strong>Watch the demo</strong><p>Every find gets a 30-second Short showing the problem and the fix, start to finish.</p></div>
+<div class="step"><b>2</b><strong>Tap the find</strong><p>Hit the button on any card to see the exact product on Amazon — price, reviews, and options.</p></div>
+<div class="step"><b>3</b><strong>Fix it for good</strong><p>Most finds are under $25 and install in minutes. New fixes added daily.</p></div>
+</div>
+</section>
+
+<footer>
+<strong>HandyFix Finds</strong> · New 30-second home fixes daily on <a href="https://www.youtube.com/@HandyFixFinds" target="_blank" rel="noopener">YouTube</a><br>
+As an Amazon Associate I earn from qualifying purchases. Prices and availability on Amazon may change.
+</footer>
+
+<script>
+// Newest find first. Add new products at the TOP of this list.
+const PRODUCTS=[
+ {name:"Drain Hair Catcher",cat:"Bathroom",badge:"★ Latest find",img:"https://i.ytimg.com/vi/yls7WBG24GQ/hqdefault.jpg",
+  problem:"Hair clogging your drain again?",
+  desc:"Drops into the drain, catches hair before it becomes a clog, lifts out and wipes clean in seconds.",
+  url:"https://www.amazon.com/dp/B07DWTPPJF/?tag=handyfixfinds-20",
+  video:"https://youtube.com/shorts/yls7WBG24GQ"},
+ {name:"Fridge Seal Cleaning Kit",cat:"Kitchen",badge:"Gross but satisfying",img:"https://i.ytimg.com/vi/44e_6Jy58bs/hqdefault.jpg",
+  problem:"Look inside your fridge seal…",
+  desc:"A narrow brush that gets into the door-seal folds nobody cleans, plus tools for the drain hole and shelves.",
+  url:"https://www.amazon.com/dp/B0F1CLYV5K/?tag=handyfixfinds-20",
+  video:"https://youtube.com/shorts/44e_6Jy58bs"},
+ {name:"No-Drill Mop & Broom Holder",cat:"Storage",badge:"Renter friendly",img:"https://i.ytimg.com/vi/qrsqHveUVQQ/hqdefault.jpg",
+  problem:"Mops falling over again?",
+  desc:"Adhesive wall grippers that hold mops and brooms upright — no drilling, no holes, removes cleanly.",
+  url:"https://www.amazon.com/dp/B01G1Y42H0/?tag=handyfixfinds-20",
+  video:"https://youtube.com/shorts/qrsqHveUVQQ"},
+];
+const grid=document.getElementById('grid'),filters=document.getElementById('filters');
+const cats=['All',...new Set(PRODUCTS.map(p=>p.cat))];
+let active='All';
+function render(){
+ grid.innerHTML=PRODUCTS.filter(p=>active==='All'||p.cat===active).map(p=>`
+ <article class="card">
+  <div class="thumb"><img src="${p.img}" alt="${p.name}" loading="lazy">
+  <span class="badge">${p.badge}</span><span class="cat">${p.cat}</span></div>
+  <div class="body"><p class="problem">${p.problem}</p><h2>${p.name}</h2>
+  <p class="desc">${p.desc}</p>
+  <a class="btn" href="${p.url}" target="_blank" rel="nofollow sponsored noopener">See it on Amazon →</a>
+  <div class="watch">▶ <a href="${p.video}" target="_blank" rel="noopener">Watch the 30-second demo</a></div>
+  </div></article>`).join('');
+ filters.innerHTML=cats.map(c=>`<button class="chip ${c===active?'on':''}" data-c="${c}">${c}</button>`).join('');
+ filters.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{active=b.dataset.c;render()});
+}
+render();
+</script>
+</body>
+</html>
